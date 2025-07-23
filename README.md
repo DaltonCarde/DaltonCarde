@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @DaltonCarde
-- 👀 I’m interested in Learning everything about the web adn coding
+- 👀 I’m interested in Learning everything about the web and coding
 - 🌱 I’m currently learning CSS and JavaScript
 - 💞️ I’m looking to collaborate on Front End dev projects 
 - 📫 How to reach me best is by my email Daltoncarde73@gmail.com
