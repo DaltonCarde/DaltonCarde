@@ -1,20 +1,21 @@
-![A pixel art sunset on Tampa Bay](assets/tampa-sunset.png)
+![Dalton Carde, full-stack developer in Tampa, Florida](assets/tampa-coast.png)
 
-<h1 align="center">Hey, I’m Dalton 👋</h1>
+I build websites and internal tools for small businesses. My public projects use Python to explore satellite imagery, flight data, and the seafloor.
 
-<p align="center">Full-stack developer in Tampa, Florida. I build websites and software for small businesses.</p>
+### Selected work
 
 <p align="center">
-  <code>TypeScript</code> &nbsp;<code>React</code> &nbsp;<code>Next.js</code> &nbsp;<code>Python</code> &nbsp;<code>JavaScript</code> &nbsp;<code>HTML</code> &nbsp;<code>CSS</code>
+  <a href="https://github.com/DaltonCarde/ionosphere-x"><img src="assets/ionosphere-x.png" width="254" alt="Ionosphere-X — Explore GPS loss and solar flares."></a> &nbsp;
+  <a href="https://github.com/DaltonCarde/orbital-shadow"><img src="assets/orbital-shadow.png" width="254" alt="OrbitalShadow — Track satellite passes over ships."></a> &nbsp;
+  <a href="https://github.com/DaltonCarde/desk-shipwreck-hunt"><img src="assets/desk-shipwreck-hunt.png" width="254" alt="Desk Shipwreck Hunt — Find wrecks on NOAA sonar maps."></a>
 </p>
 
-### What I’m exploring
+<p align="center">
+  <a href="https://daltoncarde.github.io/ionosphere-x/">Simulated demo ↗</a> &nbsp; · &nbsp;
+  <a href="https://daltoncarde.github.io/orbital-shadow/">Interactive map ↗</a> &nbsp; · &nbsp;
+  <a href="https://github.com/DaltonCarde/desk-shipwreck-hunt#readme">Project guide ↗</a>
+</p>
 
-✈️ &nbsp; **[Ionosphere-X](https://github.com/DaltonCarde/ionosphere-x)** &nbsp;·&nbsp; [Simulated demo ↗](https://daltoncarde.github.io/ionosphere-x/)<br>
-Can aircraft GPS reports help distinguish local interference from a solar flare?
+### Tech stack
 
-🛰️ &nbsp; **[OrbitalShadow](https://github.com/DaltonCarde/orbital-shadow)** &nbsp;·&nbsp; [Interactive map ↗](https://daltoncarde.github.io/orbital-shadow/)<br>
-Which satellites passed over this ship, and when will they be back?
-
-🌊 &nbsp; **[Desk Shipwreck Hunt](https://github.com/DaltonCarde/desk-shipwreck-hunt)** &nbsp;·&nbsp; [Project guide ↗](https://github.com/DaltonCarde/desk-shipwreck-hunt#readme)<br>
-Could that bump on a NOAA seafloor map be an uncharted shipwreck?
+<p align="center"><img src="assets/typescript.png" width="129" alt="TypeScript"> <img src="assets/javascript.png" width="129" alt="JavaScript"> <img src="assets/react.png" width="97" alt="React"> <img src="assets/nextjs.png" width="104" alt="Next.js"> <img src="assets/python.png" width="105" alt="Python"> <img src="assets/html5.png" width="96" alt="HTML"> <img src="assets/css3.png" width="87" alt="CSS"></p>
