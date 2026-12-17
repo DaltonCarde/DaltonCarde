@@ -1,19 +1,20 @@
-# Hi, I'm Dalton 👋
+![A pixel art sunset on Tampa Bay](assets/tampa-sunset.png)
 
-Full-stack developer in Tampa, FL. I build websites and business software, from public-facing sites to the internal tools that run the business behind them.
+<h1 align="center">Hey, I’m Dalton 👋</h1>
 
-### What I work with
+<p align="center">Full-stack developer in Tampa, Florida. I build websites and software for small businesses.</p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+<p align="center">
+  <code>TypeScript</code> &nbsp;<code>React</code> &nbsp;<code>Next.js</code> &nbsp;<code>Python</code> &nbsp;<code>JavaScript</code> &nbsp;<code>HTML</code> &nbsp;<code>CSS</code>
+</p>
 
-### What I'm doing now
+### What I’m exploring
 
-- Building custom web platforms for small businesses
-- Shipping production apps with TypeScript
+✈️ &nbsp; **[Ionosphere-X](https://github.com/DaltonCarde/ionosphere-x)** &nbsp;·&nbsp; [Simulated demo ↗](https://daltoncarde.github.io/ionosphere-x/)<br>
+Can aircraft GPS reports help distinguish local interference from a solar flare?
 
-Most of my current work is in private repositories. Happy to walk through it on request.
+🛰️ &nbsp; **[OrbitalShadow](https://github.com/DaltonCarde/orbital-shadow)** &nbsp;·&nbsp; [Interactive map ↗](https://daltoncarde.github.io/orbital-shadow/)<br>
+Which satellites passed over this ship, and when will they be back?
+
+🌊 &nbsp; **[Desk Shipwreck Hunt](https://github.com/DaltonCarde/desk-shipwreck-hunt)** &nbsp;·&nbsp; [Project guide ↗](https://github.com/DaltonCarde/desk-shipwreck-hunt#readme)<br>
+Could that bump on a NOAA seafloor map be an uncharted shipwreck?
